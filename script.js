@@ -188,7 +188,7 @@
 
     /* ================= аналитика (счётчики abacus) ================= */
     var STATS_API = 'https://abacus.jasoncameron.dev';
-    var STATS_NS = 'maks3592-roblox-script';
+    var STATS_NS = 'xbow3ry-roblox-script';
 
     function showStat(id, value) {
         var el = document.getElementById(id);
