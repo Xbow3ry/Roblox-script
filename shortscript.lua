@@ -1,4 +1,4 @@
--- By @maks3592 from GitHub. Thanks for using :)
+-- By @Xbow3ry from GitHub. Thanks for using :)
 -- Use at your own risk.
 
-loadstring(game:HttpGet("https://github.com/maks3592/Roblox-script/blob/main/script.lua?raw=true", true))()
+loadstring(game:HttpGet("https://github.com/Xbow3ry/Roblox-script/blob/main/script.lua?raw=true", true))()

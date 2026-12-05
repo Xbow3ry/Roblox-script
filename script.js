@@ -1,5 +1,5 @@
 (function () {
-    var RAW_URL = 'https://raw.githubusercontent.com/maks3592/Roblox-script/main/script.lua';
+    var RAW_URL = 'https://raw.githubusercontent.com/Xbow3ry/Roblox-script/main/script.lua';
 
     /* ================= переводы ================= */
     var I18N = {
